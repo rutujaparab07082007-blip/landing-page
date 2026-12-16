@@ -1,66 +1,64 @@
-# Ray-Ban Inspired Animated Landing Page
+# 🎨 Interactive Landing Page
 
-A modern, visually engaging landing page inspired by Ray-Ban's website design. This project focuses on creative frontend development, smooth animations, and interactive user experiences.
+A visually engaging landing page built to explore modern frontend development, creative animations, and interactive web design.
 
-## 🚀 Features
+## 🌐 Live Demo
 
-- Modern and stylish landing page design
-- Animated hero section and rotating text
-- Interactive navigation menu
-- Smooth transitions and visual effects
-- Background image transitions
-- Custom typography
-- Responsive layout styling
+**[View Landing Page](https://rutujaparab07082007-blip.github.io/landing-page/)**
 
-## 🛠️ Technologies Used
+## ✨ Features
 
-- HTML5
-- CSS3
-- JavaScript
-- GSAP
-- GSAP ScrollTrigger
-- Shery.js
-- Three.js
+- Modern and visually engaging design
+- Interactive user interface
+- Smooth animations and visual effects
+- Responsive web layout
+- Creative frontend styling
 
-## 📂 Project Structure
+## 🛠️ Built With
 
-```text
-rayban-inspired-landing-page/
-├── index.html
-├── style.css
-├── script.js
-├── images/
-└── README.md
-```
+- **HTML5** – Page structure
+- **CSS3** – Styling and layouts
+- **JavaScript** – Interactions and functionality
+- **Shery.js** – Interactive visual effects
 
-## 💻 How to Run Locally
+## 🚀 Getting Started
 
-1. Clone this repository:
+To run this project locally:
 
-   `git clone YOUR_REPOSITORY_URL`
+1. Clone the repository:
 
-2. Open the project folder in VS Code.
+   ```bash
+   git clone https://github.com/rutujaparab07082007-blip/landing-page.git
+   ```
 
-3. Open `index.html` using Live Server.
+2. Open the project folder:
 
-4. Explore the animated landing page in your browser.
+   ```bash
+   cd landing-page
+   ```
 
-## 🎯 Learning Outcomes
+3. Open `index.html` in your browser.
 
-- Understanding HTML page structure
-- Working with CSS layouts and typography
-- Implementing JavaScript interactions
-- Exploring GSAP animations
-- Learning frontend animation libraries
-- Improving UI/UX design skills
+## 📚 What I Learned
 
-## ⚠️ Disclaimer
-
-This is an independent educational frontend project inspired by Ray-Ban's visual design. It is not an official Ray-Ban website and is not affiliated with or endorsed by Ray-Ban.
+- Building interactive web interfaces
+- Working with HTML, CSS, and JavaScript
+- Exploring animation libraries
+- Creating visual effects and transitions
+- Improving frontend design skills
 
 ## 👩‍💻 Author
 
-Rutuja Parab
+**Rutuja Parab**
 
-Computer Engineering Student
+- GitHub: [@rutujaparab07082007-blip](https://github.com/rutujaparab07082007-blip)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/rutuja-parab-990747361/)
 
+## 📄 License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+---
+
+*Designed with creativity and built through experimentation.* ✨
